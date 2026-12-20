@@ -15,7 +15,7 @@ param(
 )
 
 # Set by .github/workflows/auto-update-config.yml from the repository and branch.
-$githubUsername = 'TsofnatMaman'
+$githubUsername = 'sl3053'
 $githubRepoName = 'AutoCustomBackgroundDesktop'
 $githubBranchName = 'main'
 
