@@ -6,7 +6,7 @@
     "username": "sl3053",
     "repository": "AutoCustomBackgroundDesktop",
     "branch": "main",
-    "imagePath": "backgrounds/1.jpg"
+    "imagePath": "backgrounds/2.jpg"
   },
   "wallpaper": {
     "targetDate": "2027-09-01",
@@ -14,7 +14,7 @@
     "time": "00:30",
     "targets": {
       "desktop": true,
-      "lockScreen": true
+      "lockScreen": false
     }
   }
 }
