@@ -10,11 +10,11 @@
   },
   "wallpaper": {
     "targetDate": "2027-09-01",
-    "text": "...עוד {days} ימים",
+    "text": "איידי,\nכשהספירה תיגמר -\nהכוס תישבר...\nעוד {days} ימים",
     "time": "00:30",
     "targets": {
       "desktop": true,
-      "lockScreen": false
+      "lockScreen": true
     }
   }
 }
